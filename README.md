@@ -20,3 +20,7 @@ npm test && npm run build && npm run typecheck
 
 ## Deploy
 Import the repository in Vercel; no build changes are needed. Optionally set `NEXT_PUBLIC_SITE_URL` to enable the sitemap and absolute social links.
+
+## Configuration
+
+No environment variables are required. Optionally copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_SITE_URL`.
