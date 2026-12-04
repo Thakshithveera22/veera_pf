@@ -16,7 +16,7 @@ export default function Skills() {
     <section id="skills" className="px-6 py-24">
       <div className="mx-auto max-w-3xl">
         <p className="mb-3 font-mono text-sm text-teal">Skills</p>
-        <h2 className="mb-10 font-serif text-3xl text-ink">Technical toolkit</h2>
+        <h1 className="mb-10 font-serif text-3xl text-ink">Technical toolkit</h1>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           {skillGroups.map((g) => (
@@ -26,9 +26,9 @@ export default function Skills() {
                 g.highlight ? "border-teal bg-teal/5" : "border-line bg-surface"
               }`}
             >
-              <h3 className={`mb-3 text-sm font-medium ${g.highlight ? "text-teal" : "text-ink"}`}>
+              <h2 className={`mb-3 text-sm font-medium ${g.highlight ? "text-teal" : "text-ink"}`}>
                 {g.category}
-              </h3>
+              </h2>
               <div className="flex flex-wrap gap-2">
                 {g.items.map((item) => (
                   <span

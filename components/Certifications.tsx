@@ -62,7 +62,6 @@ export default function Certifications() {
                 key={c.name}
                 onClick={() => setFlipped((f) => ({ ...f, [c.name]: !f[c.name] }))}
                 aria-pressed={isFlipped}
-                aria-label={`${c.name}. Click to ${isFlipped ? "see less" : "see issuer, year, and details"}`}
                 className="group h-36 w-full text-left [perspective:1000px]"
               >
                 <div
@@ -71,19 +70,21 @@ export default function Certifications() {
                 >
                   {/* Front */}
                   <div
+                    aria-hidden={isFlipped}
                     className="absolute inset-0 flex flex-col justify-between rounded border border-line bg-surface p-4 [backface-visibility:hidden]"
                   >
                     <div>
                       <div className="mb-2 inline-block rounded-full border border-teal/40 px-2 py-0.5 font-mono text-[0.65rem] text-teal">
                         {c.category}
                       </div>
-                      <h3 className="text-sm text-ink">{c.name}</h3>
+                      <div className="text-sm text-ink">{c.name}</div>
                     </div>
                     <span className="text-[0.7rem] text-inkDim">Click to flip &rarr;</span>
                   </div>
 
                   {/* Back */}
                   <div
+                    aria-hidden={!isFlipped}
                     className="absolute inset-0 flex flex-col justify-between rounded border border-teal/40 bg-bg p-4 [backface-visibility:hidden]"
                     style={{ transform: "rotateY(180deg)" }}
                   >

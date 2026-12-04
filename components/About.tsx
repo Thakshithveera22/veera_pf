@@ -12,7 +12,7 @@ export default function About() {
     <section id="about" className="border-t border-line bg-surface px-6 py-24">
       <div className="mx-auto max-w-3xl">
         <p className="mb-3 font-mono text-sm text-teal">About</p>
-        <h2 className="mb-8 font-serif text-3xl text-ink">Software that has to work</h2>
+        <h1 className="mb-8 font-serif text-3xl text-ink">Software that has to work</h1>
 
         {/*
           Fixed: original copy leaned on vague filler ("not collecting tools or

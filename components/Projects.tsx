@@ -56,7 +56,7 @@ export default function Projects() {
         {featured && (
           <div className="relative mb-8 overflow-hidden rounded border border-line bg-surface p-8">
             <p className="mb-2 font-mono text-xs text-teal">{featured.dates}</p>
-            <h2 className="mb-3 font-serif text-xl text-ink">{featured.title}</h2>
+            <h1 className="mb-3 font-serif text-xl text-ink">{featured.title}</h1>
             <p className="mb-6 max-w-xl text-sm text-inkDim">{featured.description}</p>
 
             {featured.spec && (
@@ -119,7 +119,7 @@ export default function Projects() {
                 key={p.title}
                 className="flex flex-col gap-3 rounded border border-line bg-surface p-6 transition-all duration-300 ease-out motion-reduce:transition-none animate-[fadein_0.3s_ease-out]"
               >
-                <h3 className="font-serif text-base leading-snug text-ink">{p.title}</h3>
+                <h2 className="font-serif text-base leading-snug text-ink">{p.title}</h2>
                 <p className="flex-grow text-sm text-inkDim">{p.description}</p>
 
                 <div className="flex flex-wrap items-center gap-2">

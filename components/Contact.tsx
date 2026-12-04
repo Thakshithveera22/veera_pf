@@ -12,7 +12,7 @@ export default function Contact() {
     <section id="contact" className="px-6 py-24">
       <div className="mx-auto max-w-3xl">
         <p className="mb-3 font-mono text-sm text-teal">Contact</p>
-        <h2 className="mb-4 font-serif text-3xl text-ink">Let's work together</h2>
+        <h1 className="mb-4 font-serif text-3xl text-ink">Let's work together</h1>
         <p className="mb-10 max-w-lg text-inkDim">
           Open to internships, research collaborations, and interesting engineering problems.
           Email or LinkedIn is the fastest way to reach me.

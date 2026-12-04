@@ -74,6 +74,7 @@ export default function Hero() {
   return (
     <section id="home" className="relative overflow-hidden px-6 pb-20 pt-28 md:pt-36">
       <svg
+        aria-hidden="true"
         className="pointer-events-none absolute -right-16 -top-10 w-[420px] opacity-30"
         viewBox="0 0 420 400"
         fill="none"

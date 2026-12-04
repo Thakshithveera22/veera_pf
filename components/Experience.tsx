@@ -14,7 +14,7 @@ export default function Experience() {
     <section id="experience" className="border-t border-line bg-surface px-6 py-24">
       <div className="mx-auto max-w-3xl">
         <p className="mb-3 font-mono text-sm text-teal">Experience</p>
-        <h2 className="mb-12 font-serif text-3xl text-ink">Career timeline</h2>
+        <h1 className="mb-12 font-serif text-3xl text-ink">Career timeline</h1>
 
         <div className="relative border-l border-line pl-8">
           {experience.map((item, i) => (
@@ -26,7 +26,7 @@ export default function Experience() {
                 style={{ marginTop: "6px" }}
               />
               <div className="mb-1 flex flex-wrap items-baseline gap-x-3">
-                <h3 className="font-serif text-lg text-ink">{item.role}</h3>
+                <h2 className="font-serif text-lg text-ink">{item.role}</h2>
                 {item.current && (
                   <span className="rounded-full border border-teal/50 px-2 py-0.5 font-mono text-[0.65rem] text-teal">
                     current

@@ -134,8 +134,8 @@ export const projects: Project[] = [
     title: "Vision + Data Intelligence Chatbot Platform",
     dates: "2026",
     description:
-      "Multimodal Q&A over images, video, and large-scale datasets — YOLOv8/OpenCV detection, FastAPI backend, conversational Streamlit interface. Architected for 25,000+ records across COCO, VisDrone, and Open Images.",
-    tags: ["Python", "FastAPI", "YOLOv8", "OpenCV", "Docker"],
+      "Multimodal Q&A over images, video, and large-scale datasets — YOLO/OpenCV detection, FastAPI backend, conversational Streamlit interface. Architected for 25,000+ records across COCO, VisDrone, and Open Images.",
+    tags: ["Python", "FastAPI", "YOLO", "OpenCV", "Docker"],
     githubUrl: "https://github.com/Thakshithveera22/vision-data-intelligence-chatbot",
   },
   {
